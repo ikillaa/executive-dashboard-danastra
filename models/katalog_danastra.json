@@ -1,0 +1,90 @@
+{
+  "model_terpilih": "CatBoost + Grid Search (d:4, lr:0.1, l2:5.0)",
+  "fitur_kategorikal": [
+    "OBJ_DESC",
+    "OBJ_BRAND",
+    "SERV_OFFICE_CODE",
+    "RO_TYPE",
+    "OCPT_DESC",
+    "BPKB_SAME_NAME",
+    "LAST_BU",
+    "ZIP_CODE"
+  ],
+  "shap_top15": [
+    {
+      "Fitur": "Utilisasi_Plafon",
+      "Mean_Abs_SHAP": 1.0581,
+      "Persentase_SHAP": 36.19
+    },
+    {
+      "Fitur": "RO_TYPE",
+      "Mean_Abs_SHAP": 0.7074,
+      "Persentase_SHAP": 24.2
+    },
+    {
+      "Fitur": "LTV_Taksasi",
+      "Mean_Abs_SHAP": 0.3335,
+      "Persentase_SHAP": 11.41
+    },
+    {
+      "Fitur": "LAST_BU",
+      "Mean_Abs_SHAP": 0.1463,
+      "Persentase_SHAP": 5.0
+    },
+    {
+      "Fitur": "GRS_DP",
+      "Mean_Abs_SHAP": 0.0997,
+      "Persentase_SHAP": 3.41
+    },
+    {
+      "Fitur": "SERV_OFFICE_CODE",
+      "Mean_Abs_SHAP": 0.0893,
+      "Persentase_SHAP": 3.05
+    },
+    {
+      "Fitur": "OCPT_DESC",
+      "Mean_Abs_SHAP": 0.0698,
+      "Persentase_SHAP": 2.39
+    },
+    {
+      "Fitur": "BPKB_SAME_NAME",
+      "Mean_Abs_SHAP": 0.0668,
+      "Persentase_SHAP": 2.28
+    },
+    {
+      "Fitur": "OBJ_DESC",
+      "Mean_Abs_SHAP": 0.0498,
+      "Persentase_SHAP": 1.7
+    },
+    {
+      "Fitur": "ZIP_CODE",
+      "Mean_Abs_SHAP": 0.0383,
+      "Persentase_SHAP": 1.31
+    },
+    {
+      "Fitur": "Usia_Kendaraan",
+      "Mean_Abs_SHAP": 0.0362,
+      "Persentase_SHAP": 1.24
+    },
+    {
+      "Fitur": "MONTH_INST",
+      "Mean_Abs_SHAP": 0.0337,
+      "Persentase_SHAP": 1.15
+    },
+    {
+      "Fitur": "NET_DP",
+      "Mean_Abs_SHAP": 0.0333,
+      "Persentase_SHAP": 1.14
+    },
+    {
+      "Fitur": "OBJ_TAHUN",
+      "Mean_Abs_SHAP": 0.0316,
+      "Persentase_SHAP": 1.08
+    },
+    {
+      "Fitur": "Installment_Ratio",
+      "Mean_Abs_SHAP": 0.0291,
+      "Persentase_SHAP": 0.99
+    }
+  ]
+}
